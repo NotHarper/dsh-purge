@@ -1,7 +1,7 @@
 {
   "assessedAt": "2026-12-17T13:30:00+08:00",
   "dshVersion": "0.3.0-rc.3",
-  "pluginVersion": "2.0.0",
+  "pluginVersion": "2.1.0",
   "dshTarget": "0.3.0-rc.3",
   "counts": {
     "pending": 64,

@@ -11,7 +11,7 @@ dsh-purge 是运行在本机已安装的 DeepSeek Harness（`@deepseek-ai/dsh`�
 | 项 | 值 |
 | --- | --- |
 | DSH | `@deepseek-ai/dsh@0.3.0-rc.3`（web profile） |
-| dsh-purge | 2.0.0 |
+| dsh-purge | 2.1.0 |
 | `engines.dsh` | `^0.3.0-rc.3` |
 | `engines.node` | `^24.22.3 \|\| >=26.13.1` |
 
