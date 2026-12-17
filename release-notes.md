@@ -1,3 +1,15 @@
+# Unreleased — dsh 0.3.0-rc.3 adaptation
+
+## 中文
+
+- 适配 **DSH 0.3.0-rc.3**（web profile）：重锚 0.3 源失配的 18 条宿主补丁、复核 pending 46 条，patchStatus 的 skipped/missing_file 归零（82 条：pending 64 / applied 6 / na 12）。
+- 声明 engines.dsh ^0.3.0-rc.3 与 dshTarget 0.3.0-rc.3，修正 dsh.client.inject；修复 system-prompt/assemble 无 tools、ctx.subagents.listChildren 移除、redteam preset 缺包等 0.3 API 断点。
+
+## English
+
+- Adapted to **DSH 0.3.0-rc.3** (web profile): re-anchored the 18 skipped host patches and re-checked the 46 pending ones; patchStatus has zero skipped/missing_file (82 total: pending 64 / applied 6 / na 12).
+- Declares engines.dsh ^0.3.0-rc.3 and dshTarget 0.3.0-rc.3, fixes dsh.client.inject, and fixes 0.3 API breaks (system-prompt/assemble without tools, removed ctx.subagents.listChildren, the redteam preset missing package).
+
 # 2.0.0
 
 ## 中文
